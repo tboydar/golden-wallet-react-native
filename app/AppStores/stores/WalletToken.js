@@ -118,7 +118,7 @@ export default class WalletToken {
         sort: 'desc',
         endblock: 99999999,
         offset: 16,
-        apikey: 'SVUJNQSR2APDFX89JJ1VKQU4TKMB6W756M'
+        apikey: ''
       }
     } else {
       data = {

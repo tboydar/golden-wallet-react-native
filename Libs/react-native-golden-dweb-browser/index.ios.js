@@ -99,7 +99,7 @@ export default class GoldenDWebBrowser extends Component {
       uri,
       addressHex,
       network,
-      infuraAPIKey = 'llyrtzQ3YhkdESt2Fzrk',
+      infuraAPIKey = '',
       jsContent,
       onLoadEnd,
       onLoadStart,

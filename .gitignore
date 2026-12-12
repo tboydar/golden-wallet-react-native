@@ -71,3 +71,11 @@ LoginPageTest.js.snap
 FoodStore.test.js
 package-lock.json
 yarn.lock
+
+# Per-project mobile configuration
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+.env
+.env.*

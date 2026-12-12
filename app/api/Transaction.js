@@ -21,7 +21,7 @@ export const fetchTransactions = (addressStr, data, page = 1) => {
  */
 export const checkStatusTransaction = (txHash) => {
   const url = URL.EtherScan.apiURL(appState.networkName)
-  const apikey = 'SVUJNQSR2APDFX89JJ1VKQU4TKMB6W756M'
+  const apikey = ''
   const params = {
     module: 'transaction',
     action: 'gettxreceiptstatus',

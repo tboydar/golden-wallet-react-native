@@ -1,40 +1,21 @@
-# Golden Wallet - Ethereum Wallet & ERC20 Tokens
-[<img src="https://raw.githubusercontent.com/goldennetwork/golden-wallet-react-native/master/screen-shots/Golden-Wallet.png">](https://itunes.apple.com/us/app/golden-best-wallet-ever/id1399824799)
+# Golden Wallet · React Native
 
-## Features
+An independent fork of the 2018 [Golden Wallet codebase](https://github.com/trangmaiq/golden-wallet-react-native) for iOS and Android. It illustrates how a React Native 0.55 client displayed Ethereum balances, ERC‑20 tokens, transaction history and a DApp browser.
 
-- [x] Create/Import Ethereum wallet
-- [x] Check balances, transactions
-- [x] Send/Receive ETH and ERC20 Token
-- [x] Tracking your balance with Notification.
-- [x] ĐAPP web browser and list collectible items.
+**Historical source only.** Do not enter a real recovery phrase, connect funded accounts or install a build for everyday use. This fork has no current app release or verified service endpoints.
 
-## Build Golden Wallet 
-### Installation
-Install `rn-nodeify` to be able to use Node.js libs.
-	
-	sudo npm i rn-nodeify -g
+[View the original wallet screens](screen-shots/Golden-Wallet.png) · [Dependencies](package.json) · [License](LICENSE)
 
-Install the dependencies in the local node_modules folder.
+## Reading the code
 
-	npm install
-#### IOS
-##### CocoaPods
-> CocoaPods 1.3+ is required
+| Area | Start here |
+| --- | --- |
+| Token state | [WalletToken store](app/AppStores/stores/WalletToken.js) |
+| Transaction history | [Transaction API](app/api/Transaction.js) |
+| Browser integration | [DApp browser screen](app/modules/DAppBrowser/DAppBrowserScreen.js) |
 
-Run from your terminal to install the library.
-	
-	cd ios
-	pod install
-	cd ../
-	
-Run Golden on iOS
-	
-	react-native run-ios
+## Build context
 
-#### Android
-Run Golden on Android
+The original project used React Native, CocoaPods and an Android Gradle build. Its npm install step runs a legacy `rn-nodeify` postinstall script. Review the dependency tree and native build files before experimenting in an isolated environment.
 
-	react-native run-android
-
-[![button](http://liquidico.com/media/content/ckeditor/2018/02/28/g1_l9SmamB.png)](https://t.me/goldenwallet)
+The checked-in service identifiers for Infura, Etherscan and Mixpanel have been cleared. Analytics stays off without a project token. The Android and iOS targets expect private test-project copies of `android/app/google-services.json` and `ios/GoogleService-Info.plist`. These files are ignored here. Network features will not work as originally configured.

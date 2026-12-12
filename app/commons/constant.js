@@ -61,7 +61,7 @@ export default {
   CHOOSE_ADDRESS: 'Choose recipient',
   ADD_FROM_ALBUM: 'Add from album',
 
-  INFURA_API_KEY: 'qMZ7EIind33NY9Azu836',
+  INFURA_API_KEY: '',
   EMPTY_NAME: 'Name cannot be blank',
   EXISTED_NAME: 'Name was existed.',
   INVALID_ADDRESS: 'Invalid Address.',

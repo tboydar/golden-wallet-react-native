@@ -12,7 +12,7 @@ export const fetchWalletInfo = (address) => {
   if (!address) return Promise.reject()
   if (appState.networkName !== NetworkConfig.networks.mainnet) {
     const urlTest = URL.EtherScan.apiURL(appState.networkName)
-    const apikey = 'SVUJNQSR2APDFX89JJ1VKQU4TKMB6W756M'
+    const apikey = ''
     const data = {
       module: 'account',
       action: 'balance',

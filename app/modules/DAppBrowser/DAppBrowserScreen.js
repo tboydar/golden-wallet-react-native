@@ -138,7 +138,7 @@ export default class DAppBrowserScreen extends Component {
               uri={url}
               addressHex={walletAddress}
               network={MainStore.appState.networkName}
-              infuraAPIKey="qMZ7EIind33NY9Azu836"
+              infuraAPIKey=''
               jsContent={jsContent}
               onSignTransaction={this.onSignTransaction}
               onLoadEnd={this.onLoadEnd}
