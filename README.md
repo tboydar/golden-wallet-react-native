@@ -14,6 +14,18 @@ An independent fork of the 2018 [Golden Wallet codebase](https://github.com/tran
 | Transaction history | [Transaction API](app/api/Transaction.js) |
 | Browser integration | [DApp browser screen](app/modules/DAppBrowser/DAppBrowserScreen.js) |
 
+## Trace an iOS app-state change on paper
+
+The [React Native AppState reference](https://reactnative.dev/docs/appstate) distinguishes an iOS interruption from a transition into the background. Read [`_handleAppStateChange`](App.js) with the previous state in one column and the incoming state in another.
+
+| Previous → incoming | Behavior in this snapshot |
+| --- | --- |
+| `active → inactive` | Dismiss the keyboard and check whether the current screen needs the visual cover. |
+| `inactive → background` | Record the background state in `NotificationStore`. |
+| `background → active` | Hide the cover and schedule the notification state update after two seconds. |
+
+Two state values can briefly differ. The handler sets `this.appState` to `active` at the end of the callback while `NotificationStore.appState` still shows `background` until the timer runs. This is a source-reading exercise only. No wallet data, device build or network access is needed.
+
 ## Build context
 
 The original project used React Native, CocoaPods and an Android Gradle build. Its npm install step runs a legacy `rn-nodeify` postinstall script. Review the dependency tree and native build files before experimenting in an isolated environment.
